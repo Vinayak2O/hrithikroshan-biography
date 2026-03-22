@@ -1,23 +1,125 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Login</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(to right, #1f4037, #99f2c8);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .parent {
+            background-color: rgba(255, 255, 255, 0.1);
+            width: 320px;
+            padding: 25px;
+            border-radius: 15px;
+            backdrop-filter: blur(10px);
+            box-shadow: 0px 5px 30px rgba(0,0,0,0.6);
+        }
+
+        h1 {
+            text-align: center;
+            color: #fff;
+        }
+
+        label {
+            color: #fff;
+        }
+
+        .form-field input {
+            margin: 10px 0;
+            width: 100%;
+            padding: 10px;
+            border-radius: 8px;
+            border: none;
+            outline: none;
+        }
+
+        .form-checkbox {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin: 10px 0;
+            color: white;
+            font-size: 14px;
+        }
+
+        .form-checkbox a {
+            color: #fff;
+            font-size: 13px;
+        }
+
+        button {
+            margin-top: 10px;
+            padding: 12px;
+            width: 100%;
+            border-radius: 8px;
+            border: none;
+            background-color: #00c9a7;
+            color: white;
+            font-size: 16px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            background-color: #008f7a;
+        }
+
+        .form-field p {
+            text-align: center;
+            color: white;
+            font-size: 14px;
+        }
+
+        .form-field a {
+            color: #00c9a7;
+        }
+
+    </style>
 </head>
+
 <body>
-    <h1 align="center">Login</h1>
-    <form action="task1.html" align="center">
-        <p>
-            <label for="email"><b>Email:</b></label>
-            <input type="email" name="email" id="email" placeholder="Enter your email" required>
-        </p>
-        <p>
-            <label for="password"><b>Password:</b></label>
-            <input type="password" name="password" id="password" placeholder="Enter your password" required>
-        </p>
-        <a href="#">Forget Password?</a>
+
+    <form action="Biography_1203.html" class="parent">
+        <h1>Login</h1>
+
+        <div class="form-field">
+            <label>Email:</label>
+            <input type="email" placeholder="Enter your email" required>
+        </div>
+
+        <div class="form-field">
+            <label>Password:</label>
+            <input type="password" placeholder="Enter your password" required>
+        </div>
+
+        <div class="form-checkbox">
+            <div>
+                <input type="checkbox"> Remember Me
+            </div>
+            <a href="#">Forgot Password?</a>
+        </div>
+
         <button>Login</button>
+
+        <div class="form-field">
+            <p>Don't have an account? <a href="index.html">Sign Up</a></p>
+        </div>
+
     </form>
+
 </body>
+
 </html>

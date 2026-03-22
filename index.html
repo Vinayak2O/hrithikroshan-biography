@@ -1,86 +1,153 @@
-<!--Name
-email
-password
-mobile number
-address textarea
-gender
-profile pic
-city
-Education
-register
-
-redirect to login.html
-email
-password
-forget password
-
-login button
-
-redirect to task.html-->
-
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Register</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(to right, #1f4037, #99f2c8);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .parent {
+            background-color: rgba(255, 255, 255, 0.1);
+            width: 400px;
+            padding: 20px;
+            border-radius: 15px;
+            backdrop-filter: blur(10px);
+            box-shadow: 0px 5px 30px rgba(0,0,0,0.5);
+        }
+
+        h1 {
+            text-align: center;
+            color: #fff;
+        }
+
+        label {
+            color: #fff;
+        }
+
+        .form-field input,
+        textarea {
+            width: 95%;
+            padding: 10px;
+            margin: 8px 0;
+            border-radius: 8px;
+            border: none;
+            outline: none;
+        }
+
+        textarea {
+            resize: none;
+        }
+
+        .form-radio {
+            margin: 10px 0;
+            color: white;
+        }
+
+        .select-city {
+            width: 100%;
+            padding: 8px;
+            border-radius: 8px;
+            border: none;
+        }
+
+        .form-button button {
+            width: 100%;
+            padding: 12px;
+            border-radius: 8px;
+            border: none;
+            background-color: #00c9a7;
+            color: white;
+            font-size: 16px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .form-button button:hover {
+            background-color: #008f7a;
+        }
+
+    </style>
 </head>
+
 <body>
-    <h1 align="center">Register</h1>
-    <form action="login.html" align="center">
-        <p>
-             <label for="name"><b>Name:</b></label>
-            <input type="text" name="name" id="name" placeholder="Enter your Name" required>
-        </p>
-        <p>
-            <label for="email"><b>Email:</b></label>
-            <input type="email" name="email" id="email" placeholder="Enter your email" required>
-        </p>
-        <p>
-            <label for="password"><b>Password:</b></label>
-            <input type="password" name="password" id="password" placeholder="Enter your password" required>
-        </p>
-        <p>
-            <label for="number"><b>Phone Number:</b></label>
-            <input type="number" name="number" id="number" placeholder="9999999999" required>
-        </p>
-        <p>
-            <label for="address"><b>Address:</b></label>
-            <input type="textarea" name="address" id="address" required>
-        </p>
-        <p>
-            <label for="gender"><b>Gender:</b></label>
-            <input type="radio" name="male" value="male">
-            <label for="male">Male</label>
-            <input type="radio" name="female" value="female">
-            <label for="female">Female</label>
-        </p>
-        <p>
-            <label for="pic"><b>Profile Pic:</b></label>
+
+    <form action="login.html" class="parent">
+        <h1>Register</h1>
+
+        <div class="form-field">
+            <label>Name:</label>
+            <input type="text" placeholder="Enter your Name" required>
+        </div>
+
+        <div class="form-field">
+            <label>Email:</label>
+            <input type="email" placeholder="Enter your email" required>
+        </div>
+
+        <div class="form-field">
+            <label>Password:</label>
+            <input type="password" placeholder="Enter your password" required>
+        </div>
+
+        <div class="form-field">
+            <label>Phone Number:</label>
+            <input type="number" placeholder="9999999999" required>
+        </div>
+
+        <div class="form-field">
+            <label>Address:</label>
+            <textarea rows="3"></textarea>
+        </div>
+
+        <div class="form-radio">
+            <label>Gender:</label><br>
+            <input type="radio" name="gender"> Male
+            <input type="radio" name="gender"> Female
+        </div>
+
+        <div>
+            <label>Profile Pic:</label>
             <input type="file">
-        </p>
-        <p>
-            <label for="city"><b>City:</b></label>
-            <select name="city" id="city">
-                <option value="select">Select Your City</option>
-                <option value="hyd">Hyderabad</option>
-                <opti on value="sec">Secunderabad</option>
-                <option value="vij">Vijaywada</option>
-                <option value="kar">Karimnagar</option>
+        </div>
+
+        <div>
+            <label>City:</label>
+            <select class="select-city">
+                <option>Select Your City</option>
+                <option>Hyderabad</option>
+                <option>Secunderabad</option>
+                <option>Vijayawada</option>
+                <option>Karimnagar</option>
             </select>
-        </p>
-        <p>
-            <label for="study"><b>Education:</b></label>
-            <input type="checkbox" value="10th" id="10th">
-            <label for="10th">10th</label>
-            <input type="checkbox" value="Inter" id="inter">
-            <label for="inter">Inter</label>
-            <input type="checkbox" value="Diploma" id="diploma">
-            <label for="diploma">Diploma</label>
-            <input type="checkbox" value="Btech" id="btech">
-            <label for="btech">Btech</label>
-        </p>
-        <button>Register</button>
+        </div>
+
+        <div>
+            <label>Education:</label><br>
+            <input type="checkbox"> 10th
+            <input type="checkbox"> Inter
+            <input type="checkbox"> Diploma
+            <input type="checkbox"> Btech
+        </div>
+
+        <div class="form-button">
+            <button>Register</button>
+        </div>
+
     </form>
+
 </body>
+
 </html>
